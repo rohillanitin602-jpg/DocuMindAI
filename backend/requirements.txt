@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+pydantic[email]
+python-multipart
+pwdlib[argon2]
+PyJWT
+langchain-text-splitters
+chromadb
+openai
+pymupdf
+pytesseract
+Pillow
+python-docx
